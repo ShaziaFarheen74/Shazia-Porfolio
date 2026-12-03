@@ -1,0 +1,270 @@
+/* ==========================================================================
+   UniqBrio Design System — Colors & Type
+   Dark-first, OLED-friendly. Paired brand gradient: orange → purple.
+   ========================================================================== */
+
+/* ---- Webfonts ------------------------------------------------------------ */
+/* Primary UI type: Inter (app ships with system-stack in React Native;
+   Inter is the closest cross-platform match for the tight, neutral feel
+   of the interface. FLAGGED: no Inter TTFs were present in the codebase —
+   substituting from Google Fonts. See README > Typography. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Display / marketing: Plus Jakarta Sans. Used for hero type on web
+   surfaces and slide headings. Same substitution caveat as above. */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+/* Monospace: Space Mono ships with the codebase (assets/fonts). */
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Mono';
+  src: url('./fonts/SpaceMono-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ---- Tokens -------------------------------------------------------------- */
+:root {
+  /* Brand ------------------------------------------------------------------ */
+  --ub-orange:          #DE7D14;
+  --ub-orange-hover:    #F08A1E;
+  --ub-orange-pressed:  #B8640A;
+  --ub-orange-tint-15:  rgba(222, 125, 20, 0.15);
+  --ub-orange-tint-08:  rgba(222, 125, 20, 0.08);
+
+  --ub-purple:          #6708C0;
+  --ub-purple-hover:    #7B1BD4;
+  --ub-purple-pressed:  #50069A;
+  --ub-purple-tint-15:  rgba(103, 8, 192, 0.15);
+  --ub-purple-tint-08:  rgba(103, 8, 192, 0.08);
+
+  /* The one true brand gradient. Used for CTAs, hero badges, and the
+     logo wordmark itself (U in purple → brio in orange). */
+  --ub-gradient-brand:  linear-gradient(135deg, #DE7D14 0%, #6708C0 100%);
+  --ub-gradient-soft:   linear-gradient(135deg, rgba(222,125,20,0.12) 0%, rgba(103,8,192,0.12) 100%);
+
+  /* Accents — used sparingly for illustrations, badges, charts. */
+  --ub-indigo:          #4F46E5;
+  --ub-coral:           #FF6B6B;
+  --ub-gold:            #FFD166;
+
+  /* Surfaces (OLED-first dark) -------------------------------------------- */
+  --ub-bg:              #09090B;   /* base — OLED true-black ish          */
+  --ub-surface:         #18181B;   /* panels, headers                       */
+  --ub-surface-alt:     #111111;   /* legacy alias used in the RN codebase  */
+  --ub-card:            #27272A;   /* elevated cards                        */
+  --ub-elevated:        #1A1A1A;   /* inputs, chips                         */
+
+  /* Borders & dividers */
+  --ub-border:          rgba(255, 255, 255, 0.08);
+  --ub-border-input:    rgba(255, 255, 255, 0.12);
+  --ub-border-strong:   rgba(255, 255, 255, 0.20);
+  --ub-divider:         rgba(255, 255, 255, 0.06);
+  --ub-border-focus:    var(--ub-orange);
+
+  /* Text ------------------------------------------------------------------ */
+  --ub-fg:              #FFFFFF;   /* primary                               */
+  --ub-fg-emphasis:     #E4E4E7;   /* slight de-emphasis from pure white    */
+  --ub-fg-secondary:    #A1A1AA;   /* secondary copy                        */
+  --ub-fg-muted:        #71717A;   /* meta, captions                        */
+  --ub-fg-disabled:     #5A5A5A;
+
+  /* Semantic -------------------------------------------------------------- */
+  --ub-success:         #22C55E;
+  --ub-success-bg:      rgba(34, 197, 94, 0.12);
+  --ub-warning:         #F97316;
+  --ub-warning-bg:      rgba(249, 115, 22, 0.12);
+  --ub-error:           #EF4444;
+  --ub-error-bg:        rgba(239, 68, 68, 0.12);
+  --ub-info:            #3B82F6;
+  --ub-info-bg:         rgba(59, 130, 246, 0.12);
+
+  /* Domain-specific badges (codebase uses these). */
+  --ub-attendance-present: #22C55E;
+  --ub-attendance-absent:  #EF4444;
+  --ub-attendance-leave:   #F59E0B;
+  --ub-payment-paid:       #22C55E;
+  --ub-payment-pending:    #F59E0B;
+  --ub-payment-overdue:    #EF4444;
+
+  /* Shadows --------------------------------------------------------------- */
+  /* UniqBrio uses *tinted* shadows — brand color at very low opacity.
+     This is a defining visual motif on dark surfaces. */
+  --ub-shadow-card:     0 4px 12px rgba(222, 125, 20, 0.08);
+  --ub-shadow-elevated: 0 8px 20px rgba(103, 8, 192, 0.12);
+  --ub-shadow-glow-orange: 0 0 24px rgba(222, 125, 20, 0.25);
+  --ub-shadow-glow-purple: 0 0 24px rgba(103, 8, 192, 0.25);
+
+  /* Radii ----------------------------------------------------------------- */
+  --ub-radius-sm:       8px;
+  --ub-radius-md:       12px;   /* default for buttons, inputs, small cards */
+  --ub-radius-lg:       16px;
+  --ub-radius-xl:       24px;   /* hero cards, modals                        */
+  --ub-radius-full:     9999px;
+
+  /* Spacing scale --------------------------------------------------------- */
+  --ub-space-0:  0;
+  --ub-space-1:  4px;
+  --ub-space-2:  8px;
+  --ub-space-3:  12px;
+  --ub-space-4:  16px;
+  --ub-space-5:  20px;
+  --ub-space-6:  24px;
+  --ub-space-8:  32px;
+  --ub-space-10: 40px;
+  --ub-space-12: 48px;
+  --ub-space-16: 64px;
+
+  /* Type families -------------------------------------------------------- */
+  --ub-font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --ub-font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, system-ui, sans-serif;
+  --ub-font-mono:    'Space Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Motion --------------------------------------------------------------- */
+  --ub-ease-standard:  cubic-bezier(0.2, 0, 0, 1);     /* material standard */
+  --ub-ease-emphasized: cubic-bezier(0.3, 0, 0, 1);
+  --ub-ease-spring:    cubic-bezier(0.34, 1.3, 0.64, 1);
+  --ub-dur-fast:   120ms;
+  --ub-dur-base:   180ms;
+  --ub-dur-slow:   280ms;
+}
+
+/* ---- Semantic type roles ------------------------------------------------ */
+/* Usage: wrap blocks with .ub-type or apply .ub-h1 etc individually. */
+
+.ub-type {
+  font-family: var(--ub-font-sans);
+  color: var(--ub-fg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.ub-display {
+  font-family: var(--ub-font-display);
+  font-size: 56px;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  color: var(--ub-fg);
+}
+
+.ub-h1 {
+  font-family: var(--ub-font-display);
+  font-size: 36px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--ub-fg);
+}
+
+.ub-h2 {
+  font-family: var(--ub-font-sans);
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+  color: var(--ub-fg);
+}
+
+.ub-h3 {
+  font-family: var(--ub-font-sans);
+  font-size: 20px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-weight: 700;
+  color: var(--ub-fg);
+}
+
+.ub-h4 {
+  font-family: var(--ub-font-sans);
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--ub-fg);
+}
+
+.ub-body {
+  font-family: var(--ub-font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  color: var(--ub-fg-emphasis);
+}
+
+.ub-body-sm {
+  font-family: var(--ub-font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ub-fg-secondary);
+}
+
+.ub-caption {
+  font-family: var(--ub-font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--ub-fg-muted);
+  letter-spacing: 0.01em;
+}
+
+.ub-overline {
+  font-family: var(--ub-font-sans);
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--ub-fg-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ub-mono {
+  font-family: var(--ub-font-mono);
+  font-size: 13px;
+  color: var(--ub-fg-secondary);
+}
+
+.ub-link {
+  color: var(--ub-orange);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ub-link:hover { color: var(--ub-orange-hover); }
+
+/* Text gradient — use for hero headlines and marketing moments only.
+   Dark-mode only; guaranteed against dark backgrounds. */
+.ub-text-gradient {
+  background: var(--ub-gradient-brand);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+          color: transparent;
+}
+
+/* ---- Base resets appropriate for app surfaces --------------------------- */
+.ub-surface {
+  background: var(--ub-bg);
+  color: var(--ub-fg);
+  font-family: var(--ub-font-sans);
+}

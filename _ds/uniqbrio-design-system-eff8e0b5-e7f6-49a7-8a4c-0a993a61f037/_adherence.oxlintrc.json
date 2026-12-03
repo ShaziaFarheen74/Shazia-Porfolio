@@ -1,0 +1,211 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "ui_kits/mobile-app/**",
+              "ui_kits/website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Space Mono|Inter|Plus Jakarta Sans))/i]",
+        "message": "Font not provided by the design system. Available: Space Mono, Inter, Plus Jakarta Sans."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {},
+    "tokens": [
+      "--ub-attendance-absent",
+      "--ub-attendance-leave",
+      "--ub-attendance-present",
+      "--ub-bg",
+      "--ub-border",
+      "--ub-border-focus",
+      "--ub-border-input",
+      "--ub-border-strong",
+      "--ub-card",
+      "--ub-coral",
+      "--ub-divider",
+      "--ub-dur-base",
+      "--ub-dur-fast",
+      "--ub-dur-slow",
+      "--ub-ease-emphasized",
+      "--ub-ease-spring",
+      "--ub-ease-standard",
+      "--ub-elevated",
+      "--ub-error",
+      "--ub-error-bg",
+      "--ub-fg",
+      "--ub-fg-disabled",
+      "--ub-fg-emphasis",
+      "--ub-fg-muted",
+      "--ub-fg-secondary",
+      "--ub-font-display",
+      "--ub-font-mono",
+      "--ub-font-sans",
+      "--ub-gold",
+      "--ub-gradient-brand",
+      "--ub-gradient-soft",
+      "--ub-indigo",
+      "--ub-info",
+      "--ub-info-bg",
+      "--ub-orange",
+      "--ub-orange-hover",
+      "--ub-orange-pressed",
+      "--ub-orange-tint-08",
+      "--ub-orange-tint-15",
+      "--ub-payment-overdue",
+      "--ub-payment-paid",
+      "--ub-payment-pending",
+      "--ub-purple",
+      "--ub-purple-hover",
+      "--ub-purple-pressed",
+      "--ub-purple-tint-08",
+      "--ub-purple-tint-15",
+      "--ub-radius-full",
+      "--ub-radius-lg",
+      "--ub-radius-md",
+      "--ub-radius-sm",
+      "--ub-radius-xl",
+      "--ub-shadow-card",
+      "--ub-shadow-elevated",
+      "--ub-shadow-glow-orange",
+      "--ub-shadow-glow-purple",
+      "--ub-space-0",
+      "--ub-space-1",
+      "--ub-space-10",
+      "--ub-space-12",
+      "--ub-space-16",
+      "--ub-space-2",
+      "--ub-space-3",
+      "--ub-space-4",
+      "--ub-space-5",
+      "--ub-space-6",
+      "--ub-space-8",
+      "--ub-success",
+      "--ub-success-bg",
+      "--ub-surface",
+      "--ub-surface-alt",
+      "--ub-warning",
+      "--ub-warning-bg"
+    ],
+    "tokenKinds": {
+      "--ub-orange": "color",
+      "--ub-orange-hover": "color",
+      "--ub-orange-pressed": "color",
+      "--ub-orange-tint-15": "color",
+      "--ub-orange-tint-08": "color",
+      "--ub-purple": "color",
+      "--ub-purple-hover": "color",
+      "--ub-purple-pressed": "color",
+      "--ub-purple-tint-15": "color",
+      "--ub-purple-tint-08": "color",
+      "--ub-gradient-brand": "other",
+      "--ub-gradient-soft": "other",
+      "--ub-indigo": "color",
+      "--ub-coral": "color",
+      "--ub-gold": "color",
+      "--ub-bg": "color",
+      "--ub-surface": "color",
+      "--ub-surface-alt": "color",
+      "--ub-card": "color",
+      "--ub-elevated": "color",
+      "--ub-border": "color",
+      "--ub-border-input": "color",
+      "--ub-border-strong": "color",
+      "--ub-divider": "color",
+      "--ub-border-focus": "color",
+      "--ub-fg": "color",
+      "--ub-fg-emphasis": "color",
+      "--ub-fg-secondary": "color",
+      "--ub-fg-muted": "color",
+      "--ub-fg-disabled": "color",
+      "--ub-success": "color",
+      "--ub-success-bg": "color",
+      "--ub-warning": "color",
+      "--ub-warning-bg": "color",
+      "--ub-error": "color",
+      "--ub-error-bg": "color",
+      "--ub-info": "color",
+      "--ub-info-bg": "color",
+      "--ub-attendance-present": "color",
+      "--ub-attendance-absent": "color",
+      "--ub-attendance-leave": "color",
+      "--ub-payment-paid": "color",
+      "--ub-payment-pending": "color",
+      "--ub-payment-overdue": "color",
+      "--ub-shadow-card": "shadow",
+      "--ub-shadow-elevated": "shadow",
+      "--ub-shadow-glow-orange": "shadow",
+      "--ub-shadow-glow-purple": "shadow",
+      "--ub-radius-sm": "radius",
+      "--ub-radius-md": "radius",
+      "--ub-radius-lg": "radius",
+      "--ub-radius-xl": "radius",
+      "--ub-radius-full": "radius",
+      "--ub-space-0": "spacing",
+      "--ub-space-1": "spacing",
+      "--ub-space-2": "spacing",
+      "--ub-space-3": "spacing",
+      "--ub-space-4": "spacing",
+      "--ub-space-5": "spacing",
+      "--ub-space-6": "spacing",
+      "--ub-space-8": "spacing",
+      "--ub-space-10": "spacing",
+      "--ub-space-12": "spacing",
+      "--ub-space-16": "spacing",
+      "--ub-font-sans": "font",
+      "--ub-font-display": "font",
+      "--ub-font-mono": "font",
+      "--ub-ease-standard": "other",
+      "--ub-ease-emphasized": "other",
+      "--ub-ease-spring": "other",
+      "--ub-dur-fast": "other",
+      "--ub-dur-base": "other",
+      "--ub-dur-slow": "other"
+    },
+    "fontFamilies": [
+      "Inter",
+      "Plus Jakarta Sans",
+      "Space Mono"
+    ]
+  }
+}
