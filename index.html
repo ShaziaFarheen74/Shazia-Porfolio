@@ -58,6 +58,7 @@ input::placeholder,textarea::placeholder{color:#71717A}
 </helmet>
 
 {{ cursor }}
+{{ guide }}
 <div ref="{{ progressRef }}" aria-hidden="true" style="position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,#6708C0,#4F46E5,#3B82F6);z-index:150;box-shadow:0 0 12px rgba(59,130,246,0.6)"></div>
 
 <header style="position:fixed;top:16px;left:0;right:0;z-index:100;display:flex;justify-content:center;padding:0 16px;pointer-events:none">
@@ -113,7 +114,7 @@ input::placeholder,textarea::placeholder{color:#71717A}
 
   <div style="position:relative;z-index:2;max-width:1320px;width:100%;margin:0 auto;opacity:calc(1 - var(--hs, 0) * 1.15 * var(--hsOn, 1));transform:translate3d(0, calc(var(--hs, 0) * 100px * var(--hsOn, 1)), 0)">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:clamp(14px,3vh,40px);opacity:{{ fadeO }};transition:opacity 900ms ease 200ms">
-      <div style="display:flex;align-items:center;gap:14px;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#A1A1AA"><span style="width:36px;height:1px;background:linear-gradient(90deg,#B57BEB,#60A5FA)"></span>Shazia Farheen R M</div>
+      <div style="display:flex;align-items:center;gap:16px;font-family:'Space Mono',monospace;font-size:clamp(15px,1.4vw,19px);font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 0 18px rgba(181,123,235,0.45)"><span style="width:44px;height:2px;background:linear-gradient(90deg,#B57BEB,#60A5FA)"></span>Shazia Farheen R M</div>
       <span style="display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:9999px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:12.5px;font-weight:500;color:#E4E4E7"><span style="width:7px;height:7px;border-radius:50%;background:#22C55E;animation:ub-pulse 2s ease-out infinite"></span>Full Stack Developer at UniqBotz Infotech</span>
     </div>
 
@@ -132,7 +133,6 @@ input::placeholder,textarea::placeholder{color:#71717A}
           <a href="assets/Shazia_Farheen_Resume.pdf" download="Shazia_Farheen_Resume.pdf" onMouseMove="{{ magMove }}" onMouseLeave="{{ magLeave }}" style="display:inline-flex;padding:1.5px;border-radius:9999px;background:conic-gradient(from var(--ang), rgba(255,255,255,0.12) 0deg, #B57BEB 70deg, #60A5FA 140deg, rgba(255,255,255,0.12) 200deg, rgba(255,255,255,0.12) 360deg);animation:ub-ang 4s linear infinite;text-decoration:none;transition:transform 450ms cubic-bezier(0.34,1.3,0.64,1)">
             <span style="display:inline-flex;align-items:center;gap:10px;padding:15.5px 26px;border-radius:9999px;background:#0E0C16;color:#fff;font-size:16px;font-weight:600"><span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">download</span>Download Resume</span>
           </a>
-          <a href="#contact" onClick="{{ nav.contact }}" style="display:inline-flex;align-items:center;gap:6px;padding:12px 6px;color:#E4E4E7;font-size:16px;font-weight:600;text-decoration:none;background-image:linear-gradient(90deg,#B57BEB,#60A5FA);background-size:0% 1.5px;background-repeat:no-repeat;background-position:0 85%;transition:background-size 350ms cubic-bezier(0.2,0,0,1), color 200ms" style-hover="color:#fff;background-size:100% 1.5px">Contact Me<span class="material-symbols-outlined" aria-hidden="true" style="font-size:18px">north_east</span></a>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px">
           <a href="{{ githubHref }}" onClick="{{ onGithub }}" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:9999px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.10);color:#E4E4E7;font-size:13.5px;font-weight:500;text-decoration:none;transition:border-color 200ms, background 200ms" style-hover="color:#fff;border-color:rgba(181,123,235,0.6);background:rgba(103,8,192,0.15)"><span class="material-symbols-outlined" aria-hidden="true" style="font-size:18px">code</span>GitHub</a>
@@ -177,31 +177,27 @@ input::placeholder,textarea::placeholder{color:#71717A}
     </div>
   </div>
 
-  <a href="#about" onClick="{{ nav.about }}" aria-label="Scroll to About" style="position:absolute;z-index:3;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:#71717A;opacity:{{ fadeO }};transition:opacity 1000ms ease 1400ms" style-hover="color:#fff">
-    <span style="position:relative;width:24px;height:38px;border-radius:14px;border:1.5px solid rgba(255,255,255,0.28);display:block"><span style="position:absolute;top:7px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:linear-gradient(180deg,#B57BEB,#60A5FA);animation:ub-scroll 1.8s cubic-bezier(0.2,0,0,1) infinite"></span></span>
-    <span style="font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.32em;text-transform:uppercase">Scroll</span>
-  </a>
 </section>
 
-<div aria-hidden="true" style="position:relative;overflow:hidden;padding:30px 0;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06);background:#09090B">
+<div aria-hidden="true" style="position:relative;overflow:hidden;padding:18px 0;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06);background:#09090B">
   <div style="display:flex;width:max-content;animation:ub-marquee 46s linear infinite">
-    <div style="display:flex;align-items:center;gap:44px;padding-right:44px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,96px);letter-spacing:-0.04em;line-height:1;white-space:nowrap">
-      <span style="color:#E4E4E7">React Native</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Generative AI</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Supabase</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Next.js</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Claude Code</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Multi-Tenant SaaS</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">TypeScript</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+    <div style="display:flex;align-items:center;gap:28px;padding-right:28px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(24px,3vw,44px);letter-spacing:-0.04em;line-height:1;white-space:nowrap">
+      <span style="color:#E4E4E7">React Native</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Generative AI</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Supabase</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Next.js</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Claude Code</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Multi-Tenant SaaS</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">TypeScript</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
     </div>
-    <div style="display:flex;align-items:center;gap:44px;padding-right:44px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(40px,6.4vw,96px);letter-spacing:-0.04em;line-height:1;white-space:nowrap">
-      <span style="color:#E4E4E7">React Native</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Generative AI</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Supabase</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Next.js</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Claude Code</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">Multi-Tenant SaaS</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
-      <span style="color:#E4E4E7">TypeScript</span><span style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+    <div style="display:flex;align-items:center;gap:28px;padding-right:28px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(24px,3vw,44px);letter-spacing:-0.04em;line-height:1;white-space:nowrap">
+      <span style="color:#E4E4E7">React Native</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Generative AI</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Supabase</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Next.js</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="background:linear-gradient(100deg,#B57BEB,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent">Claude Code</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">Multi-Tenant SaaS</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
+      <span style="color:#E4E4E7">TypeScript</span><span style="width:9px;height:9px;flex:none;border-radius:50%;background:linear-gradient(135deg,#6708C0,#3B82F6)"></span>
     </div>
   </div>
 </div>
@@ -954,9 +950,13 @@ input::placeholder,textarea::placeholder{color:#71717A}
           <a href="mailto:shaziafarheen74@gmail.com" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(22px,2.7vw,38px);font-weight:700;letter-spacing:-0.03em;color:#fff;text-decoration:none;overflow-wrap:anywhere;background-image:linear-gradient(90deg,#B57BEB,#60A5FA);background-size:0% 2px;background-repeat:no-repeat;background-position:0 100%;padding-bottom:4px;transition:background-size 450ms cubic-bezier(0.2,0,0,1)" style-hover="color:#fff;background-size:100% 2px">shaziafarheen74@gmail.com</a>
           <button type="button" onClick="{{ copyEmail }}" aria-label="Copy email address" style="width:42px;height:42px;flex:none;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);color:#E4E4E7;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color 200ms, background 200ms" style-hover="border-color:#B57BEB;background:rgba(103,8,192,0.2);color:#fff"><span class="material-symbols-outlined" aria-hidden="true" style="font-size:18px">content_copy</span></button>
         </div>
-        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:36px">
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px">
           <a href="tel:+919148191234" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(18px,1.8vw,24px);font-weight:600;letter-spacing:-0.02em;color:#A1A1AA;text-decoration:none" style-hover="color:#fff">+91 91481 91234</a>
           <button type="button" onClick="{{ copyPhone }}" aria-label="Copy phone number" style="width:36px;height:36px;flex:none;border-radius:50%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);color:#A1A1AA;cursor:pointer;display:flex;align-items:center;justify-content:center" style-hover="border-color:#B57BEB;color:#fff"><span class="material-symbols-outlined" aria-hidden="true" style="font-size:16px">content_copy</span></button>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:36px">
+          <a href="https://wa.me/919148191234" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp" style="width:52px;height:52px;flex:none;border-radius:50%;background:rgba(37,211,102,0.12);border:1px solid rgba(37,211,102,0.45);color:#25D366;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 20px rgba(37,211,102,0.12);transition:transform 200ms cubic-bezier(0.34,1.3,0.64,1), background 200ms, border-color 200ms" style-hover="color:#fff;background:#25D366;border-color:#25D366;transform:translateY(-2px)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.43 9.43m8.02-17.45A11.27 11.27 0 0 0 12.05.72C5.8.72.71 5.8.71 12.05c0 2 .52 3.95 1.52 5.67L.62 23.58l6-1.57a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02"></path></svg></a>
+          <a href="tel:+919148191234" aria-label="Call +91 91481 91234" title="Call" style="width:52px;height:52px;flex:none;border-radius:50%;background:rgba(96,165,250,0.12);border:1px solid rgba(96,165,250,0.45);color:#60A5FA;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 20px rgba(59,130,246,0.12);transition:transform 200ms cubic-bezier(0.34,1.3,0.64,1), background 200ms, border-color 200ms" style-hover="color:#fff;background:#3B82F6;border-color:#3B82F6;transform:translateY(-2px)"><span class="material-symbols-outlined" aria-hidden="true" style="font-size:24px">call</span></a>
         </div>
         <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">
           <a href="mailto:shaziafarheen74@gmail.com?subject=Hello%20Shazia" onMouseMove="{{ magMove }}" onMouseLeave="{{ magLeave }}" style="display:inline-flex;padding:1.5px;border-radius:9999px;background:conic-gradient(from var(--ang), #6708C0, #3B82F6, #B57BEB, #6708C0);animation:ub-ang 4s linear infinite;text-decoration:none;box-shadow:0 14px 50px rgba(79,70,229,0.45);transition:transform 450ms cubic-bezier(0.34,1.3,0.64,1)">
@@ -1070,13 +1070,14 @@ input::placeholder,textarea::placeholder{color:#71717A}
 </sc-if>
 
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;githubUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://github.com/ShaziaFarheen74&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Links&quot;},&quot;cursorFx&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Full&quot;,&quot;Reduced&quot;],&quot;default&quot;:&quot;Full&quot;,&quot;tsType&quot;:&quot;'Full' | 'Reduced'&quot;,&quot;section&quot;:&quot;Motion&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;githubUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://github.com/ShaziaFarheen74&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Links&quot;},&quot;cursorFx&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Full&quot;,&quot;Reduced&quot;],&quot;default&quot;:&quot;Full&quot;,&quot;tsType&quot;:&quot;'Full' | 'Reduced'&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;guide&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Guide&quot;},&quot;guideSpeech&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Always&quot;,&quot;Auto-hide&quot;],&quot;default&quot;:&quot;Always&quot;,&quot;tsType&quot;:&quot;'Always' | 'Auto-hide'&quot;,&quot;section&quot;:&quot;Guide&quot;}}">
 class Component extends DCLogic {
   state = {
     active: 'home', w: 1280, menuOpen: false, heroIn: false,
     cluster: 'ai', skill: 'Claude Code', expTab: 0,
     cmdOpen: false, cmdQ: '', cmdI: 0, toast: '',
     form: { name: '', email: '', subject: '', message: '' }, touched: {}, submitted: false, sent: false,
+    gIdx: 0, guideHidden: false,
   };
 
   // ---- Content (edit here) ----
@@ -1275,6 +1276,338 @@ class Component extends DCLogic {
       h('text', { x: 100, y: 180, textAnchor: 'middle', fontFamily: "'Space Mono', monospace", fontSize: 11, fontWeight: 700, fill: '#fff' }, '</>'));
   };
 
+  // ---- Guide character: walks through the page and presents each section ----
+  GUIDE = [
+    { el: 'home', side: 'right', pose: 'wave', icon: 'waving_hand', tag: 'Hello', line: "Hi, I'm Shazia's guide bot. Take the 60-second tour, or tap Ask me for quick answers about her work.", cta: 'Start tour' },
+    { el: 'about', side: 'left', pose: 'present', icon: 'person', holo: 'PROFILE', tag: 'About', line: 'Shazia builds the whole thing: schema, multi-tenant architecture, web apps, PWAs and native mobile.' },
+    { el: 'skills', side: 'right', pose: 'juggle', icon: 'hub', tag: 'Skills', line: "Pick a cluster, then a skill. I'll show you exactly where she used it." },
+    { el: 'projects', go: 'work-academyone', side: 'right', pose: 'point', icon: 'apartment', holo: 'SAAS', tag: 'Project 01', acts: [{ label: 'Discuss this project', icon: 'chat', ask: 'academyone' }], line: 'A multi-tenant SaaS platform with role-based access and tenant isolation on Supabase.' },
+    { el: 'work-aicontent', side: 'left', pose: 'magic', icon: 'auto_awesome', holo: 'GEN AI', tag: 'Project 02', acts: [{ label: 'Discuss this project', icon: 'chat', ask: 'aicontent' }], line: 'One platform for text, image and video generation across multiple LLM services.' },
+    { el: 'work-aiframework', side: 'right', pose: 'type', icon: 'terminal', holo: 'CLAUDE', tag: 'Project 03', acts: [{ label: 'Discuss this project', icon: 'chat', ask: 'aiframework' }], line: 'Her AI-assisted dev framework: Claude Code plus Claude Design, connected to Supabase.' },
+    { el: 'work-mobile', side: 'left', pose: 'phone', icon: 'restaurant', holo: 'PWA', tag: 'Project 04', acts: [{ label: 'Discuss this project', icon: 'chat', ask: 'mobile' }], line: 'A restaurant management app that ships as a mobile app and an installable PWA.' },
+    { el: 'experience', side: 'right', pose: 'read', icon: 'work', holo: 'NOW', tag: 'Experience', acts: [{ label: 'Resume (PDF)', icon: 'download', do: 'resume' }], line: 'Today she builds production SaaS as a Full Stack Developer at UniqBotz Infotech.' },
+    { el: 'contact', side: 'left', pose: 'mail', icon: 'mail', holo: 'HELLO', tag: 'Contact', acts: [{ label: 'Resume (PDF)', icon: 'download', do: 'resume' }, { label: 'Copy email', icon: 'content_copy', do: 'email' }], line: "That's the tour. Have a role or an idea? Send Shazia a message.", cta: 'Back to top' },
+  ];
+  GUIDE_QA = [
+    { q: 'What does she build?', a: 'Full stack web and mobile products: SaaS platforms, installable PWAs, React Native apps, and Generative AI features powered by LLMs.', acts: [{ label: 'See her work', icon: 'grid_view', go: 'projects' }] },
+    { q: "What's her core stack?", a: 'React, Next.js, TypeScript, React Native with Expo, Node.js, Supabase, PostgreSQL and MongoDB, shipped on Vercel and Cloudflare.', acts: [{ label: 'Explore skills', icon: 'hub', go: 'skills' }] },
+    { q: 'What AI work has she done?', a: 'She integrates multiple LLM services for text, image and video generation, and built an AI-assisted development framework with Claude Code and Claude Design.', acts: [{ label: 'See the AI projects', icon: 'auto_awesome', go: 'work-aicontent' }] },
+    { q: 'Where does she work now?', a: 'Full Stack Developer at UniqBotz Infotech since 2025, building production SaaS. Before that, a Full Stack Developer internship at Besant Technologies in 2024.', acts: [{ label: 'See experience', icon: 'work_history', go: 'experience' }, { label: 'Resume (PDF)', icon: 'download', do: 'resume' }] },
+    { q: 'How do I reach her?', a: 'Email ' + this.EMAIL + ' or call ' + this.PHONE + '. Her resume is one click away.', acts: [{ label: 'Copy email', icon: 'content_copy', do: 'email' }, { label: 'Resume (PDF)', icon: 'download', do: 'resume' }, { label: 'LinkedIn', icon: 'open_in_new', do: 'linkedin' }] },
+  ];
+  guideAct = (a) => {
+    if (a.go) this.go(a.go);
+    else if (a.do === 'resume') this.downloadResume();
+    else if (a.do === 'email') this.copy(this.EMAIL, 'Email copied');
+    else if (a.do === 'linkedin') window.open(this.LINKEDIN, '_blank', 'noopener');
+    else if (a.ask && this.ask[a.ask]) this.ask[a.ask]();
+  };
+  guideNext = () => {
+    const i = this.state.gIdx;
+    if (i >= this.GUIDE.length - 1) { this.go('home'); return; }
+    const n = this.GUIDE[i + 1]; this.go(n.go || n.el);
+  };
+  setGuideHidden = (v) => { this.setState({ guideHidden: v }); try { localStorage.setItem('sf-guide-hidden', v ? '1' : '0'); } catch (e) {} };
+
+  Guide = (props) => {
+    const h = React.createElement;
+    const stations = this.GUIDE;
+    const P = React.useRef(props); P.current = props;
+    const R = React.useRef({}).current;
+    const SR = React.useRef(null), TK = React.useRef(false);
+    const ref = (k) => (el) => { R[k] = el; };
+    const [arrived, setArrived] = React.useState(false);
+    const [chars, setChars] = React.useState(0);
+    const [open, setOpen] = React.useState(true);
+    const [mode, setMode] = React.useState('tour');
+    const [qi, setQi] = React.useState(-1);
+    const st = stations[props.idx] || stations[0];
+    const QA = props.qa || [];
+    const text = mode === 'ask' ? (qi >= 0 && QA[qi] ? QA[qi].a : 'What would you like to know about Shazia? Pick a question.') : st.line;
+    const compact = props.compact;
+    const W = compact ? 92 : 152, H = Math.round(W * 200 / 140);
+    TK.current = arrived && chars < text.length;
+
+    React.useEffect(() => { setOpen(true); setMode('tour'); setQi(-1); }, [props.idx]);
+    React.useEffect(() => {
+      if (!arrived) { setChars(0); return; }
+      const L = text.length;
+      if (props.still) { setChars(L); return; }
+      let n = 0; setChars(0); const id = setInterval(() => { n += 2; setChars(Math.min(n, L)); if (n >= L) clearInterval(id); }, 18);
+      return () => clearInterval(id);
+    }, [arrived, text]);
+    React.useEffect(() => {
+      if (!arrived || mode === 'ask' || !(props.autoHide || compact)) return;
+      const id = setTimeout(() => setOpen(false), 9000);
+      return () => clearTimeout(id);
+    }, [arrived, props.idx, props.autoHide, compact, mode]);
+
+    React.useEffect(() => {
+      const t0 = performance.now();
+      const S = { x: 0, y: 0, vx: 0, vy: 0, sc: 1, op: 0, face: 1, fly: 0, idx: -1, live: false, liveAt: 0.2, hopAt: -9, hopH: 30, popAt: -9, rel: null, arrived: false, last: t0, t0,
+        A: { ls: 10, le: -10, rs: -10, re: 10, hd: 0, ex: 0, ey: 0 } };
+      SR.current = S;
+      const lerp = (p, q, k) => p + (q - p) * k;
+      const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+      const DG = Math.PI / 180;
+      const target = () => {
+        const p = P.current, s = stations[p.idx] || stations[0];
+        const vw = window.innerWidth, vh = window.innerHeight || 800;
+        const w = p.compact ? 92 : 152, hh = Math.round(w * 200 / 140), m = p.compact ? 4 : 22;
+        return { x: s.side === 'left' ? m : vw - w - m, y: p.hidden ? vh + 60 : vh - hh - (p.compact ? 12 : 22), w, hh };
+      };
+      const fk = (sx, sy, u, f) => { const r1 = u * DG, r2 = (u + f) * DG, ex = sx - 20 * Math.sin(r1), ey = sy + 20 * Math.cos(r1); return [ex - 24 * Math.sin(r2), ey + 24 * Math.cos(r2)]; };
+      const poseT = (name, t) => {
+        const o = { ls: 10, le: -10, rs: -10, re: 10 + Math.sin(t * 1.6) * 3, hd: 0, ex: 0, ey: 0 };
+        switch (name) {
+          case 'wave': { const on = (t % 4.6) < 2.8; o.rs = on ? -150 : -10; o.re = on ? -22 + Math.sin(t * 10) * 26 : 10; o.hd = on ? 6 : 0; o.ex = 1; break; }
+          case 'present': case 'point': o.rs = -90 + Math.sin(t * 3) * 4; o.re = -4; o.ls = 18; o.le = -30; o.hd = 5; o.ex = 2.5; break;
+          case 'juggle': { const bb = Math.sin(t * 2.4) * 8; o.ls = 50 + bb; o.le = 70; o.rs = -50 + bb; o.re = -70; o.hd = Math.sin(t * 1.2) * 4; o.ey = -2; break; }
+          case 'magic': o.rs = -128 + Math.sin(t * 2.6) * 10; o.re = -28 + Math.cos(t * 2.6) * 14; o.ls = 18; o.le = -30; o.hd = 4; o.ex = 2; o.ey = -1.5; break;
+          case 'type': { const j = Math.sin(t * 18); o.ls = -20 + j * 3; o.le = -25 + j * 6; o.rs = 20 + j * 3; o.re = 25 - j * 6; o.hd = 6; o.ey = 2.5; o.ex = 1; break; }
+          case 'phone': { const tap = (t % 2.4) < 1.2 ? Math.max(0, Math.sin(t * 14)) * 14 : 0; o.rs = -84; o.re = -12 + tap; o.ls = 18; o.le = -30; o.hd = 4; o.ex = 2.5; break; }
+          case 'read': o.rs = -70; o.re = -30; o.ls = 18; o.le = -30; o.ex = 1.5 + Math.sin(t * 1.4) * 2; o.ey = 0.5; o.hd = 3; break;
+          case 'mail': { const c = (t % 3.2) / 3.2; if (c < 0.32) { o.rs = -160; o.re = 40; } else if (c < 0.46) { o.rs = -100; o.re = 10; } else { o.rs = -40; o.re = 10; } o.ls = 18; o.le = -30; o.hd = 3; o.ex = 2; break; }
+        }
+        return o;
+      };
+      const T0 = target();
+      const img = document.querySelector('#home img');
+      const r = img && img.getBoundingClientRect();
+      const fromOrb = P.current.idx === 0 && !P.current.hidden && r && r.width > 40 && r.bottom > 0 && r.top < (window.innerHeight || 800);
+      if (fromOrb) { S.x = r.left + r.width / 2 - T0.w / 2; S.y = r.top + r.height / 2 - T0.hh / 2; S.sc = 0.2; S.liveAt = 1.5; S.popX = r.left + r.width / 2; S.popY = r.top + r.height / 2; }
+      else { S.x = T0.x; S.y = (window.innerHeight || 800) + 60; }
+      const set = (k, v) => { const el = R[k]; if (el) el.setAttribute('transform', v); };
+      const show = (k, on) => { const el = R[k]; if (el) el.style.display = on ? '' : 'none'; };
+      const att = (k, n, v) => { const el = R[k]; if (el) el.setAttribute(n, v); };
+      const FX = ['orbs', 'orbsB', 'sparks', 'keys', 'plane'];
+      let raf = 0;
+      const loop = (now) => {
+        raf = requestAnimationFrame(loop);
+        const p = P.current, still = p.still;
+        const dt = Math.min(0.05, (now - S.last) / 1000); S.last = now;
+        const t = (now - S.t0) / 1000, tp = still ? 1 : t;
+        const s = stations[p.idx] || stations[0];
+        const T = target();
+        if (S.idx !== p.idx) {
+          if (S.idx !== -1 && S.live && Math.abs(T.x - S.x) < 60 && !p.hidden) { S.hopAt = t; S.hopH = 30; }
+          S.idx = p.idx; S.arrived = false; setArrived(false);
+        }
+        if (!S.live && t >= S.liveAt) { S.live = true; if (fromOrb) { S.popAt = t; S.hopAt = t; S.hopH = 70; } }
+        if (S.live) {
+          if (still) { S.x = T.x; S.y = T.y; S.vx = S.vy = 0; S.sc = 1; S.op = p.hidden ? 0 : 1; }
+          else {
+            S.vx = lerp(S.vx, clamp((T.x - S.x) * 5, -950, 950), 1 - Math.exp(-dt * 6)); S.x += S.vx * dt;
+            S.vy = lerp(S.vy, clamp((T.y - S.y) * 7, -1600, 1600), 1 - Math.exp(-dt * 8)); S.y += S.vy * dt;
+            S.sc = lerp(S.sc, 1, 1 - Math.exp(-dt * 7));
+            S.op = lerp(S.op, p.hidden ? 0 : 1, 1 - Math.exp(-dt * (p.hidden ? 5 : 10)));
+          }
+          if (!S.arrived && !p.hidden && Math.abs(T.x - S.x) < 4 && Math.abs(T.y - S.y) < 4 && Math.abs(S.vx) < 25 && (t - S.hopAt) > 0.6) { S.arrived = true; setArrived(true); }
+        }
+        S.fly = still ? 0 : lerp(S.fly, clamp((Math.abs(S.vx) + Math.abs(S.vy) * 0.5) / 240, 0, 1), 1 - Math.exp(-dt * 8));
+        const k = S.fly;
+        const want = (k > 0.25 && Math.abs(S.vx) > 30) ? Math.sign(S.vx) : (s.side === 'left' ? 1 : -1);
+        S.face = still ? want : lerp(S.face, want, 1 - Math.exp(-dt * 10));
+        const a = poseT(s.pose, tp), fl = { ls: 30, le: 10, rs: -30, re: -10, hd: 0, ex: 2.5, ey: 0 };
+        const fA = 1 - Math.exp(-dt * 14);
+        for (const key in S.A) { const tg = lerp(a[key], fl[key], k); S.A[key] = still ? tg : lerp(S.A[key], tg, fA); }
+        const A = S.A;
+        set('uL', 'translate(42 108) rotate(' + A.ls.toFixed(2) + ')'); set('fL', 'translate(0 20) rotate(' + A.le.toFixed(2) + ')');
+        set('uR', 'translate(98 108) rotate(' + A.rs.toFixed(2) + ')'); set('fR', 'translate(0 20) rotate(' + A.re.toFixed(2) + ')');
+        set('head', 'rotate(' + A.hd.toFixed(2) + ' 70 98)');
+        const happy = s.pose === 'wave' || (S.arrived && (t % 9) < 1.2) || k > 0.6;
+        show('eyeN', !happy); show('eyeH', happy);
+        const blink = (!still && (t % 3.6) < 0.12) ? 0.12 : 1;
+        set('eyes', 'translate(' + A.ex.toFixed(2) + ' ' + A.ey.toFixed(2) + ')');
+        set('eyeN', 'translate(0 63) scale(1 ' + blink + ') translate(0 -63)');
+        const talk = (!still && TK.current) ? Math.abs(Math.sin(t * 16)) : 0;
+        set('mouth', 'translate(70 77) scale(' + (1 + talk * 1.4).toFixed(2) + ' ' + (1 + talk * 1.6).toFixed(2) + ') translate(-70 -77)');
+        att('mouth', 'opacity', (0.35 + talk * 0.65).toFixed(2));
+        att('core', 'opacity', (0.55 + 0.45 * Math.sin(tp * 3)).toFixed(2));
+        att('ant', 'opacity', (0.5 + 0.5 * Math.sin(tp * 4)).toFixed(2));
+        const hover = still ? 0 : Math.sin(t * 2.2) * 3.5;
+        set('legs', 'rotate(' + (k * 14).toFixed(2) + ' 70 146)');
+        const fs = still ? 0.7 : 0.55 + k * 0.9 + Math.sin(t * 40) * 0.08;
+        set('jets', 'translate(0 186) scale(1 ' + fs.toFixed(3) + ') translate(0 -186)');
+        const hp = (t - S.hopAt) / 0.6, hop = (!still && hp >= 0 && hp < 1) ? -Math.sin(Math.PI * hp) * S.hopH : 0;
+        const lean = still ? 0 : clamp(S.vx / 80, -12, 12);
+        const fx = (S.face < 0 ? -1 : 1) * Math.max(0.12, Math.abs(S.face));
+        set('char', 'translate(0 ' + (hop + hover).toFixed(2) + ') rotate(' + lean.toFixed(2) + ' 70 120) translate(70 0) scale(' + fx.toFixed(3) + ' 1) translate(-70 0)');
+        set('shadow', 'translate(70 196) scale(' + (1 + (hop + hover) / 110).toFixed(3) + ' 1) translate(-70 -196)');
+        if (R.root) { R.root.style.transform = 'translate3d(' + S.x.toFixed(1) + 'px,' + S.y.toFixed(1) + 'px,0) scale(' + S.sc.toFixed(3) + ')'; R.root.style.opacity = S.op.toFixed(3); }
+        if (R.holoBox) R.holoBox.style.transform = 'translateY(' + (hop + hover).toFixed(1) + 'px)';
+        if (R.scan) R.scan.style.top = ((tp * 45) % 100).toFixed(1) + '%';
+        if (R.pop) {
+          const pp = (t - S.popAt) / 0.7;
+          if (pp >= 0 && pp < 1 && !still) { R.pop.style.display = ''; R.pop.style.transform = 'translate3d(' + S.popX + 'px,' + S.popY + 'px,0) scale(' + (0.3 + pp * 2.2) + ')'; R.pop.style.opacity = (0.9 * (1 - pp)).toFixed(3); }
+          else R.pop.style.display = 'none';
+        }
+        const on = S.live && k < 0.3 ? s.pose : '';
+        FX.forEach(n => show(n, false));
+        const hR = fk(98, 108, A.rs, A.re);
+        if (on === 'juggle') {
+          show('orbs', true); show('orbsB', true);
+          for (let i = 0; i < 4; i++) {
+            const an = tp * 1.7 + i * Math.PI / 2, x = 70 + 50 * Math.cos(an), y = 40 + 12 * Math.sin(an), fr = Math.sin(an) > 0, sc = (0.9 + 0.25 * Math.sin(an)).toFixed(3);
+            const tr = 'translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ') scale(' + sc + ')';
+            set('of' + i, tr); set('ob' + i, tr); show('of' + i, fr); show('ob' + i, !fr);
+          }
+        }
+        if (on === 'magic') {
+          show('sparks', true);
+          for (let i = 0; i < 6; i++) {
+            const q = (tp * 0.9 + i / 6) % 1, an = (i * 60 + 20) * DG, d = 5 + q * 28;
+            set('sp' + i, 'translate(' + (hR[0] + Math.cos(an) * d).toFixed(2) + ' ' + (hR[1] + Math.sin(an) * d - q * 6).toFixed(2) + ') scale(' + Math.sin(q * Math.PI).toFixed(3) + ') rotate(' + (q * 90).toFixed(1) + ')');
+          }
+        }
+        if (on === 'type') {
+          show('keys', true);
+          for (let i = 0; i < 3; i++) {
+            const q = (tp * 0.6 + i / 3) % 1;
+            set('cg' + i, 'translate(' + ([54, 70, 86][i] + Math.sin(q * 6 + i) * 3).toFixed(2) + ' ' + (140 - q * 44).toFixed(2) + ') scale(' + (0.8 + 0.4 * q).toFixed(2) + ')');
+            att('cg' + i, 'opacity', (1 - q).toFixed(2));
+          }
+        }
+        if (on === 'mail') {
+          show('plane', true);
+          const c = (tp % 3.2) / 3.2;
+          let x, y, o = 1;
+          if (c < 0.4) { S.rel = null; x = hR[0]; y = hR[1] - 4; }
+          else { if (!S.rel) S.rel = [hR[0], hR[1] - 4]; const q = (c - 0.4) / 0.6; x = S.rel[0] + q * 150; y = S.rel[1] - q * 80 - Math.sin(q * Math.PI) * 18; o = 1 - q * q; }
+          set('plane', 'translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ') rotate(-18)'); att('plane', 'opacity', o.toFixed(2));
+        }
+      };
+      raf = requestAnimationFrame(loop);
+      return () => cancelAnimationFrame(raf);
+    }, []);
+
+    const onPoke = () => { const S = SR.current; if (S) { S.hopAt = (performance.now() - S.t0) / 1000; S.hopH = 26; } setOpen(true); };
+
+    // ---- robot drawing (symmetric; mirrored to face the content) ----
+    const WH = 'url(#rbWhite)', DK = '#27272A', BL = '#60A5FA';
+    const arm = (u, f, x, deg) => h('g', { ref: ref(u), transform: 'translate(' + x + ' 108) rotate(' + deg + ')' },
+      h('rect', { x: -5.5, y: -2, width: 11, height: 24, rx: 5.5, fill: WH }),
+      h('g', { ref: ref(f), transform: 'translate(0 20)' },
+        h('rect', { x: -5, y: 0, width: 10, height: 22, rx: 5, fill: WH }),
+        h('circle', { r: 5, fill: DK }),
+        h('rect', { x: -5.2, y: 15, width: 10.4, height: 2.2, rx: 1.1, fill: BL, opacity: 0.85 }),
+        h('circle', { cy: 24, r: 5.6, fill: '#18181B' }),
+        h('circle', { cy: 24, r: 2, fill: BL, opacity: 0.7 })),
+      h('circle', { r: 7, fill: DK }), h('circle', { r: 3, fill: '#3F3F46' }));
+    const orb = (id, i, back) => h('g', { key: id + i, ref: ref(id + i) },
+      h('circle', { r: 5.2, fill: ['#B57BEB', '#60A5FA', '#4F46E5', '#93C5FD'][i], opacity: back ? 0.5 : 1 }),
+      h('circle', { cx: -1.6, cy: -1.6, r: 1.7, fill: '#fff', opacity: back ? 0.3 : 0.75 }));
+    const star = 'M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3 Z';
+    const chev = 'M-2.5 -3 L-5.5 0 L-2.5 3 M2.5 -3 L5.5 0 L2.5 3';
+    const leg = (x) => h('g', null,
+      h('rect', { x: x - 7.5, y: 148, width: 15, height: 30, rx: 7, fill: WH }),
+      h('circle', { cx: x, cy: 150, r: 7, fill: DK }),
+      h('rect', { x: x - 10, y: 175, width: 20, height: 9, rx: 4.5, fill: '#18181B' }),
+      h('rect', { x: x - 8, y: 182.6, width: 16, height: 1.6, rx: 0.8, fill: BL, opacity: 0.9 }));
+    const svg = h('svg', { viewBox: '0 0 140 200', width: W, height: H, 'aria-hidden': true, style: { position: 'absolute', left: 0, top: 0, overflow: 'visible', pointerEvents: 'none', filter: 'drop-shadow(0 10px 22px rgba(59,130,246,0.35))' } },
+      h('defs', null,
+        h('linearGradient', { id: 'rbWhite', x1: 0, y1: 0, x2: 1, y2: 1 }, h('stop', { offset: '0%', stopColor: '#FFFFFF' }), h('stop', { offset: '55%', stopColor: '#E4E4E7' }), h('stop', { offset: '100%', stopColor: '#A1A1AA' })),
+        h('linearGradient', { id: 'rbVisor', x1: 0, y1: 0, x2: 0, y2: 1 }, h('stop', { offset: '0%', stopColor: '#1E1B4B' }), h('stop', { offset: '100%', stopColor: '#09090B' })),
+        h('linearGradient', { id: 'rbJet', x1: 0, y1: 0, x2: 0, y2: 1 }, h('stop', { offset: '0%', stopColor: '#93C5FD', stopOpacity: 0.95 }), h('stop', { offset: '45%', stopColor: '#3B82F6', stopOpacity: 0.7 }), h('stop', { offset: '100%', stopColor: '#6708C0', stopOpacity: 0 })),
+        h('radialGradient', { id: 'rbGlow' }, h('stop', { offset: '0%', stopColor: '#60A5FA', stopOpacity: 0.95 }), h('stop', { offset: '100%', stopColor: '#60A5FA', stopOpacity: 0 })),
+        h('filter', { id: 'rbBlur', x: '-50%', y: '-50%', width: '200%', height: '200%' }, h('feGaussianBlur', { stdDeviation: 1.6, result: 'b' }), h('feMerge', null, h('feMergeNode', { in: 'b' }), h('feMergeNode', { in: 'SourceGraphic' })))),
+      h('ellipse', { ref: ref('shadow'), cx: 70, cy: 196, rx: 30, ry: 4.5, fill: 'rgba(59,130,246,0.4)' }),
+      h('g', { ref: ref('char'), onClick: onPoke, style: { pointerEvents: 'visiblePainted', cursor: 'pointer' } },
+        h('g', { ref: ref('jets') },
+          h('path', { d: 'M50 184 Q57 214 64 184 Z', fill: 'url(#rbJet)' }),
+          h('path', { d: 'M76 184 Q83 214 90 184 Z', fill: 'url(#rbJet)' })),
+        h('g', { ref: ref('legs') }, leg(57), leg(83)),
+        h('rect', { x: 52, y: 136, width: 36, height: 12, rx: 6, fill: DK }),
+        h('rect', { x: 46, y: 102, width: 48, height: 40, rx: 17, fill: WH }),
+        h('path', { d: 'M52 110 Q56 104 64 104', stroke: '#fff', strokeWidth: 2.4, fill: 'none', strokeLinecap: 'round', opacity: 0.9 }),
+        h('circle', { cx: 70, cy: 118, r: 9, fill: '#18181B' }),
+        h('circle', { cx: 70, cy: 118, r: 6.5, fill: 'none', stroke: BL, strokeWidth: 2.4, filter: 'url(#rbBlur)' }),
+        h('circle', { ref: ref('core'), cx: 70, cy: 118, r: 3, fill: '#93C5FD' }),
+        h('rect', { x: 62, y: 130, width: 16, height: 3, rx: 1.5, fill: BL, opacity: 0.85 }),
+        h('g', { ref: ref('keys'), style: { display: 'none' } },
+          h('path', { d: 'M44 150 L96 150 L104 162 L36 162 Z', fill: 'rgba(96,165,250,0.16)', stroke: 'rgba(96,165,250,0.75)', strokeWidth: 1 }),
+          h('path', { d: 'M48 154 L92 154 M44 158 L96 158 M56 150 L52 162 M70 150 L70 162 M84 150 L88 162', stroke: 'rgba(147,197,253,0.45)', strokeWidth: 0.7 }),
+          [0, 1, 2].map(i => h('path', { key: i, ref: ref('cg' + i), d: chev, stroke: i === 1 ? '#B57BEB' : '#93C5FD', strokeWidth: 1.5, fill: 'none', strokeLinecap: 'round', strokeLinejoin: 'round' }))),
+        arm('uL', 'fL', 42, 10), arm('uR', 'fR', 98, -10),
+        h('rect', { x: 63, y: 94, width: 14, height: 10, rx: 3, fill: DK }),
+        h('g', { ref: ref('orbsB'), style: { display: 'none' } },
+          h('ellipse', { cx: 70, cy: 40, rx: 50, ry: 12, fill: 'none', stroke: 'rgba(147,197,253,0.4)', strokeWidth: 1, strokeDasharray: '3 3' }),
+          [0, 1, 2, 3].map(i => orb('ob', i, true))),
+        h('g', { ref: ref('head') },
+          h('line', { x1: 70, y1: 30, x2: 70, y2: 20, stroke: DK, strokeWidth: 2.2, strokeLinecap: 'round' }),
+          h('circle', { cx: 70, cy: 30, r: 3.4, fill: DK }),
+          h('circle', { ref: ref('ant'), cx: 70, cy: 18.5, r: 3.4, fill: '#B57BEB', filter: 'url(#rbBlur)' }),
+          h('circle', { cx: 36, cy: 64, r: 8.5, fill: WH }), h('circle', { cx: 36, cy: 64, r: 5, fill: DK }), h('circle', { cx: 36, cy: 64, r: 3.4, fill: 'none', stroke: BL, strokeWidth: 1.4 }),
+          h('circle', { cx: 104, cy: 64, r: 8.5, fill: WH }), h('circle', { cx: 104, cy: 64, r: 5, fill: DK }), h('circle', { cx: 104, cy: 64, r: 3.4, fill: 'none', stroke: BL, strokeWidth: 1.4 }),
+          h('ellipse', { cx: 70, cy: 62, rx: 35, ry: 33, fill: WH }),
+          h('path', { d: 'M46 42 Q56 31 72 30', stroke: '#fff', strokeWidth: 3, fill: 'none', strokeLinecap: 'round' }),
+          h('rect', { x: 44, y: 46, width: 52, height: 38, rx: 18, fill: 'url(#rbVisor)', stroke: 'rgba(96,165,250,0.55)', strokeWidth: 1.2 }),
+          h('path', { d: 'M52 52 Q60 48 70 48', stroke: 'rgba(255,255,255,0.35)', strokeWidth: 2, fill: 'none', strokeLinecap: 'round' }),
+          h('g', { ref: ref('eyes'), filter: 'url(#rbBlur)' },
+            h('g', { ref: ref('eyeN') },
+              h('rect', { x: 55, y: 57, width: 9, height: 12, rx: 4.5, fill: BL }), h('rect', { x: 76, y: 57, width: 9, height: 12, rx: 4.5, fill: BL }),
+              h('circle', { cx: 61.5, cy: 60, r: 1.4, fill: '#fff', opacity: 0.8 }), h('circle', { cx: 82.5, cy: 60, r: 1.4, fill: '#fff', opacity: 0.8 })),
+            h('path', { ref: ref('eyeH'), d: 'M55 66 Q59.5 57 64 66 M76 66 Q80.5 57 85 66', stroke: BL, strokeWidth: 3.2, fill: 'none', strokeLinecap: 'round', style: { display: 'none' } }),
+            h('rect', { ref: ref('mouth'), x: 66, y: 76, width: 8, height: 2, rx: 1, fill: '#93C5FD', opacity: 0.35 }))),
+        h('g', { ref: ref('sparks'), style: { display: 'none' } },
+          [0, 1, 2, 3, 4, 5].map(i => h('path', { key: i, ref: ref('sp' + i), d: star, fill: ['#B57BEB', '#60A5FA', '#fff'][i % 3] }))),
+        h('g', { ref: ref('plane'), style: { display: 'none' } },
+          h('path', { d: 'M-8 1 L9 -5 L-1 6 Z', fill: '#F4F4F5' }),
+          h('path', { d: 'M-1 6 L1 0 L9 -5 Z', fill: '#93C5FD' })),
+        h('g', { ref: ref('orbs'), style: { display: 'none' } }, [0, 1, 2, 3].map(i => orb('of', i, false)))));
+
+    // ---- hologram panel beside the robot (shows what it is presenting) ----
+    const left = st.side === 'left', inward = left ? 'left' : 'right';
+    const holoOn = arrived && !!st.holo && !props.hidden;
+    const HW = compact ? 50 : 70, HH = compact ? 42 : 58;
+    const holo = h('div', { ref: ref('holoBox'), 'aria-hidden': true, style: { position: 'absolute', top: Math.round(H * 0.5 - HH / 2), [inward]: W - (compact ? 2 : 4), width: HW, height: HH, perspective: 240, pointerEvents: 'none' } },
+      h('div', { style: { position: 'relative', width: '100%', height: '100%', boxSizing: 'border-box', borderRadius: 10, overflow: 'hidden', border: '1px solid rgba(96,165,250,0.6)', background: 'linear-gradient(180deg, rgba(96,165,250,0.2) 0%, rgba(103,8,192,0.16) 100%)', boxShadow: '0 0 24px rgba(59,130,246,0.35), inset 0 0 14px rgba(96,165,250,0.25)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: compact ? 2 : 4, opacity: holoOn ? 1 : 0, transform: (holoOn ? 'scale(1)' : 'scale(0.4)') + ' rotateY(' + (left ? -16 : 16) + 'deg)', transformOrigin: left ? '0% 50%' : '100% 50%', transition: 'opacity 260ms cubic-bezier(0.2,0,0,1), transform 320ms cubic-bezier(0.34,1.3,0.64,1)' } },
+        h('span', { className: 'material-symbols-outlined', style: { fontSize: compact ? 18 : 24, color: '#BFDBFE', textShadow: '0 0 10px rgba(96,165,250,0.9)' } }, st.icon || 'auto_awesome'),
+        h('span', { style: { fontFamily: "'Space Mono',monospace", fontSize: compact ? 7 : 8.5, fontWeight: 700, letterSpacing: '0.12em', color: '#BFDBFE' } }, st.holo || ''),
+        h('span', { ref: ref('scan'), style: { position: 'absolute', left: 0, right: 0, top: 0, height: 2, background: 'linear-gradient(90deg, transparent, rgba(147,197,253,0.9), transparent)' } })));
+
+    // ---- speech bubble ----
+    const N = stations.length;
+    const showB = arrived && open && !props.hidden;
+    const sr = { position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap' };
+    const mi = (name, size) => h('span', { className: 'material-symbols-outlined', 'aria-hidden': true, style: { fontSize: size } }, name);
+    const inAsk = mode === 'ask', qa = inAsk && qi >= 0 ? QA[qi] : null;
+    const pill = (label, onClick, icon, primary, key) => h('button', { key: key || label, type: 'button', onClick, style: { height: 32, padding: icon ? '0 12px 0 10px' : '0 12px', border: primary ? 'none' : '1px solid rgba(255,255,255,0.12)', borderRadius: 9999, background: primary ? 'linear-gradient(135deg,#6708C0 0%,#4F46E5 55%,#3B82F6 100%)' : 'rgba(255,255,255,0.03)', color: '#fff', cursor: 'pointer', fontSize: 12.5, fontWeight: primary ? 700 : 600, display: 'inline-flex', alignItems: 'center', gap: 5, whiteSpace: 'nowrap', flex: 'none', boxShadow: primary ? '0 6px 16px rgba(79,70,229,0.35)' : 'none' } }, icon ? mi(icon, 15) : null, label);
+    const ghost = (label, onClick) => h('button', { type: 'button', onClick, style: { height: 32, padding: '0 8px', border: 'none', borderRadius: 9999, background: 'transparent', color: '#A1A1AA', cursor: 'pointer', fontSize: 12.5, fontWeight: 600, whiteSpace: 'nowrap' } }, label);
+    const acts = qa ? (qa.acts || []) : inAsk ? [] : (st.acts || []);
+    const bubble = h('div', { style: { position: 'absolute', bottom: Math.round(H * 0.66), [left ? 'left' : 'right']: Math.round(W * 0.86), width: compact ? 222 : 300, maxWidth: 'calc(100vw - ' + Math.round(W + 20) + 'px)', maxHeight: 'calc(100vh - ' + Math.round(H * 0.66 + 40) + 'px)', overflowY: 'auto', boxSizing: 'border-box', padding: compact ? '12px 13px' : '14px 16px', borderRadius: left ? '16px 16px 16px 4px' : '16px 16px 4px 16px', background: 'rgba(24,24,27,0.95)', backdropFilter: 'blur(12px)', WebkitBackdropFilter: 'blur(12px)', border: '1px solid rgba(96,165,250,0.32)', boxShadow: '0 8px 20px rgba(59,130,246,0.2)', color: '#E4E4E7', pointerEvents: showB ? 'auto' : 'none', opacity: showB ? 1 : 0, transform: showB ? 'translateY(0) scale(1)' : 'translateY(8px) scale(0.96)', transformOrigin: left ? '0% 100%' : '100% 100%', transition: 'opacity 240ms cubic-bezier(0.2,0,0,1), transform 280ms cubic-bezier(0.34,1.3,0.64,1)' } },
+      h('div', { style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 6 } },
+        h('span', { style: { fontFamily: "'Space Mono',monospace", fontSize: 10.5, letterSpacing: '0.16em', textTransform: 'uppercase', color: '#60A5FA' } }, inAsk ? 'Ask me' : st.tag),
+        h('div', { style: { display: 'flex', alignItems: 'center', gap: 2, marginRight: -6 } },
+          h('button', { type: 'button', onClick: props.onHide, style: { height: 26, padding: '0 8px', border: 'none', borderRadius: 8, background: 'transparent', color: '#71717A', cursor: 'pointer', fontSize: 11.5, fontWeight: 600, whiteSpace: 'nowrap' } }, 'Hide guide'),
+          h('button', { type: 'button', onClick: () => setOpen(false), 'aria-label': 'Close speech bubble', style: { width: 26, height: 26, border: 'none', borderRadius: 8, background: 'transparent', color: '#71717A', cursor: 'pointer', fontSize: 13, lineHeight: 1 } }, '\u2715'))),
+      qa ? h('div', { style: { fontSize: 12.5, fontWeight: 700, color: '#fff', marginBottom: 4 } }, qa.q) : null,
+      h('p', { style: { margin: 0, fontSize: compact ? 13 : 14, lineHeight: 1.5, textWrap: 'pretty' } },
+        h('span', { style: sr }, text),
+        h('span', { 'aria-hidden': true }, text.slice(0, chars)),
+        h('span', { 'aria-hidden': true, style: { color: 'transparent' } }, text.slice(chars))),
+      inAsk && !qa ? h('div', { style: { display: 'flex', flexDirection: 'column', gap: 6, marginTop: 10 } },
+        QA.map((q, i) => h('button', { key: i, type: 'button', onClick: () => setQi(i), style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, textAlign: 'left', padding: '8px 10px 8px 12px', borderRadius: 10, border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.02)', color: '#E4E4E7', fontSize: 12.5, fontWeight: 600, cursor: 'pointer' } }, q.q, h('span', { className: 'material-symbols-outlined', 'aria-hidden': true, style: { fontSize: 16, color: '#60A5FA' } }, 'chevron_right')))) : null,
+      acts.length ? h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 10 } }, acts.map((x, i) => pill(x.label, () => props.onAct(x), x.icon, false, 'a' + i))) : null,
+      h('div', { style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginTop: 12 } },
+        inAsk
+          ? ghost(qa ? 'More questions' : 'Back to tour', () => { if (qa) setQi(-1); else setMode('tour'); })
+          : h('span', { style: { fontFamily: "'Space Mono',monospace", fontSize: 11, color: '#71717A', whiteSpace: 'nowrap' } }, String(props.idx + 1).padStart(2, '0') + ' / ' + String(N).padStart(2, '0')),
+        h('div', { style: { display: 'flex', alignItems: 'center', gap: 4 } },
+          inAsk
+            ? (qa ? ghost('Back to tour', () => { setMode('tour'); setQi(-1); }) : null)
+            : ghost('Ask me', () => { setMode('ask'); setQi(-1); }),
+          inAsk ? null : h('button', { type: 'button', onClick: props.onNext, style: { height: 32, padding: '0 12px 0 14px', border: 'none', borderRadius: 9999, background: 'linear-gradient(135deg,#6708C0 0%,#4F46E5 55%,#3B82F6 100%)', color: '#fff', cursor: 'pointer', fontSize: 12.5, fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 4, whiteSpace: 'nowrap', flex: 'none', boxShadow: '0 6px 16px rgba(79,70,229,0.35)' } }, st.cta || 'Next stop', mi(props.idx === N - 1 ? 'north' : 'arrow_forward', 16)))));
+
+    const launcher = h('button', { type: 'button', onClick: props.onShow, 'aria-label': 'Show guide', title: 'Show guide', style: { position: 'fixed', left: 20, bottom: 20, zIndex: 95, width: 52, height: 52, border: '1px solid rgba(96,165,250,0.45)', borderRadius: '50%', cursor: 'pointer', background: '#18181B', boxShadow: '0 8px 20px rgba(59,130,246,0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#60A5FA', opacity: props.hidden ? 1 : 0, transform: props.hidden ? 'scale(1)' : 'scale(0.6)', pointerEvents: props.hidden ? 'auto' : 'none', transition: 'opacity 240ms cubic-bezier(0.2,0,0,1), transform 280ms cubic-bezier(0.34,1.3,0.64,1)' } },
+      mi('smart_toy', 26));
+
+    return h(React.Fragment, null,
+      h('div', { ref: ref('pop'), 'aria-hidden': true, style: { position: 'fixed', left: -60, top: -60, width: 120, height: 120, borderRadius: '50%', border: '2px solid rgba(96,165,250,0.9)', boxShadow: '0 0 40px rgba(59,130,246,0.6), inset 0 0 30px rgba(181,123,235,0.4)', pointerEvents: 'none', zIndex: 95, display: 'none' } }),
+      h('div', { ref: ref('root'), style: { position: 'fixed', left: 0, top: 0, width: W, height: H, zIndex: 95, pointerEvents: 'none', opacity: 0, willChange: 'transform, opacity' } }, bubble, holo, svg),
+      launcher);
+  };
+
   // ---- Helpers ----
   reduced() {
     if (this.props.motion === 'Reduced') return true;
@@ -1317,6 +1650,7 @@ class Component extends DCLogic {
     window.addEventListener('resize', this.onResize);
     window.addEventListener('keydown', this.onKey);
     this.setState({ w: window.innerWidth });
+    try { if (localStorage.getItem('sf-guide-hidden') === '1') this.setState({ guideHidden: true }); } catch (e) {}
     this.heroT = setTimeout(() => this.setState({ heroIn: true }), 80);
     setTimeout(() => { this.tick(); this.setupReveal(); }, 50);
   }
@@ -1354,6 +1688,10 @@ class Component extends DCLogic {
     for (const id of this.SECTIONS) { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top <= vh * 0.4) active = id; }
     if (H > 0 && y >= H - 4) active = 'contact';
     if (active !== this.state.active) this.setState({ active });
+    let gi = 0;
+    this.GUIDE.forEach((g, i) => { const el = document.getElementById(g.el); if (el && el.getBoundingClientRect().top <= vh * 0.55) gi = i; });
+    if (H > 0 && y >= H - 4) gi = this.GUIDE.length - 1;
+    if (gi !== this.state.gIdx) this.setState({ gIdx: gi });
   };
   setupReveal() {
     if (this.reduced() || !('IntersectionObserver' in window)) return;
@@ -1533,6 +1871,7 @@ class Component extends DCLogic {
       progressRef: this.progressRef, heroRef: this.heroRef, aboutRef: this.aboutRef, cmdInputRef: this.cmdInputRef,
       cursor: h(this.Cursor, { on: P.cursorFx !== false && !red }),
       particles: h(this.Particles, { still: red }),
+      guide: P.guide === false ? null : h(this.Guide, { idx: s.gIdx, compact: s.w < 760, still: red, autoHide: P.guideSpeech === 'Auto-hide', hidden: s.guideHidden, onNext: this.guideNext, qa: this.GUIDE_QA, onAct: this.guideAct, onHide: () => this.setGuideHidden(true), onShow: () => this.setGuideHidden(false) }),
       avatar: h(this.Avatar),
       nav: this.nav, navBg, navColor, isDesktop, isMobile: !isDesktop,
       menuOpen: s.menuOpen, showMobileMenu: s.menuOpen && !isDesktop, menuIcon: s.menuOpen ? 'close' : 'menu',
