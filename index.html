@@ -1589,11 +1589,11 @@ class Component extends DCLogic {
       inAsk && !qa ? h('div', { style: { display: 'flex', flexDirection: 'column', gap: 6, marginTop: 10 } },
         QA.map((q, i) => h('button', { key: i, type: 'button', onClick: () => setQi(i), style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, textAlign: 'left', padding: '8px 10px 8px 12px', borderRadius: 10, border: '1px solid rgba(255,255,255,0.08)', background: 'rgba(255,255,255,0.02)', color: '#E4E4E7', fontSize: 12.5, fontWeight: 600, cursor: 'pointer' } }, q.q, h('span', { className: 'material-symbols-outlined', 'aria-hidden': true, style: { fontSize: 16, color: '#60A5FA' } }, 'chevron_right')))) : null,
       acts.length ? h('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 10 } }, acts.map((x, i) => pill(x.label, () => props.onAct(x), x.icon, false, 'a' + i))) : null,
-      h('div', { style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginTop: 12 } },
+      h('div', { style: { display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', columnGap: 8, rowGap: 6, marginTop: 12 } },
         inAsk
           ? ghost(qa ? 'More questions' : 'Back to tour', () => { if (qa) setQi(-1); else setMode('tour'); })
           : h('span', { style: { fontFamily: "'Space Mono',monospace", fontSize: 11, color: '#71717A', whiteSpace: 'nowrap' } }, String(props.idx + 1).padStart(2, '0') + ' / ' + String(N).padStart(2, '0')),
-        h('div', { style: { display: 'flex', alignItems: 'center', gap: 4 } },
+        h('div', { style: { display: 'flex', alignItems: 'center', gap: 4, marginLeft: 'auto' } },
           inAsk
             ? (qa ? ghost('Back to tour', () => { setMode('tour'); setQi(-1); }) : null)
             : ghost('Ask me', () => { setMode('ask'); setQi(-1); }),
